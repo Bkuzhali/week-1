@@ -1,0 +1,15 @@
+[submodule "Algorithm-Data-Structure"]
+	path = Algorithm-Data-Structure
+	url = https://github.com/Bkuzhali/Algorithm-Data-Structure.git
+[submodule "Java_Design_Patterns"]
+	path = Java_Design_Patterns
+	url = https://github.com/Bkuzhali/Java_Design_Patterns.git
+[submodule "PL-SQL"]
+	path = PL-SQL
+	url = https://github.com/Bkuzhali/PL-SQL.git
+[submodule "SLF4J-Framework-"]
+	path = SLF4J-Framework-
+	url = https://github.com/Bkuzhali/SLF4J-Framework-.git
+[submodule "TDD-using-JUnit5-and-Mockito"]
+	path = TDD-using-JUnit5-and-Mockito
+	url = https://github.com/Bkuzhali/TDD-using-JUnit5-and-Mockito.git
